@@ -2,11 +2,11 @@
 // Until these five are filled in, the game works as normal but only for one player.
 // Copy each one from Firebase (Project settings > Your apps) and keep the " " marks.
 window.PETAL_ONLINE = {
-  apiKey: "PASTE_HERE",
-  authDomain: "PASTE_HERE",
-  databaseURL: "PASTE_HERE",
-  projectId: "PASTE_HERE",
-  appId: "PASTE_HERE"
+  apiKey: "AIzaSyBG5E-d7iMvLc0bJwMhqaBIDfSEA0-C0lc",
+  authDomain: "aynrose-petalpals.firebaseapp.com",
+  databaseURL: "https://aynrose-petalpals-default-rtdb.asia-southeast1.firebasedatabase.app",
+  projectId: "aynrose-petalpals",
+  appId: "1:263051054480:web:c923679ae5b8eeb27b3715"
 };
 
 // PETAL PALS PAYMENT
